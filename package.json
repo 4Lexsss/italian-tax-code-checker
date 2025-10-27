@@ -1,0 +1,26 @@
+{
+  "name": "italian-tax-code-checker",
+  "version": "0.1.0",
+  "description": "Validate an Italian codice fiscale: structure, check character, and the birth date and sex it encodes.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "codice-fiscale": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "codice-fiscale",
+    "italy",
+    "id-verification",
+    "kyc",
+    "tax-id",
+    "validation",
+    "checksum"
+  ],
+  "license": "MIT"
+}
